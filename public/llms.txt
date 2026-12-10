@@ -1,0 +1,29 @@
+# JeffEats
+
+> JeffEats is Jeff Su's personal restaurant and food recommendation site: 223 places he actually recommends, drawn from his Yelp Elite reviews (149 Yelp reviews, Elite for 2 years) and his Google Maps reviews (397 reviews as a Level 8 Google Local Guide). Each pick gives Jeff's own star rating, what he ordered, what he'd get again, and a link to the full review on Yelp or Google Maps.
+
+- Homepage: https://jeffeats.jeffventures.org/
+
+## What is on the page
+
+The site is a single page with two sections:
+
+- **The Picks** (`/#picks`): all 223 food picks, filterable by search text, location, cuisine/type, review source (Yelp or Google), and star rating, and sortable by location or rating. Picks are concentrated in the San Francisco Bay Area — San Ramon, Dublin, Danville, San Jose, Walnut Creek, San Francisco, Fremont, Pleasanton — plus Hawaii (Kauai, Maui), Las Vegas, Taiwan (Taipei, Kaohsiung, Tainan, Taichung), and other US cities Jeff has visited (Los Angeles, Sacramento, New Orleans, Salt Lake City, Reno, Tokyo and more).
+- **Jeff's Extra Takes** (`/#extra`): longer, more personal write-ups that don't fit Yelp's format — timing tips, the story behind a regular spot, and places with no Yelp listing at all.
+
+## Cuisines and types covered
+
+Taiwanese, Thai, sushi and Japanese, ramen, hot pot, Korean BBQ, Vietnamese, Mexican, burgers, pizza, sandwiches, BBQ, poke, noodles, tea and boba, coffee, cafes, bakeries, ice cream and desserts, bars, and food halls/markets.
+
+## Full reviews
+
+- Jeff Su on Google Maps: https://www.google.com/maps/contrib/105819077711359822751/reviews/
+- Yelp picks link directly to the original review on Yelp; Google picks link to Jeff's Google Maps profile.
+
+## Related JeffVentures sites
+
+- JeffVentures home: https://jeffventures.org
+- Videos: https://videos.jeffventures.org
+- Shows: https://shows.jeffventures.org
+- Parks: https://parks.jeffventures.org
+- Ski conditions: https://tahoe.jeffventures.org, https://utah.jeffventures.org, https://colorado.jeffventures.org, https://canada.jeffventures.org, https://japan.jeffventures.org, https://icecoast.jeffventures.org
